@@ -1,0 +1,6 @@
+# ghr projects: one line per foldyard project (box). Copy to ~/.config/ghr/projects
+# and re-run install.sh after every change.
+#
+# name        port    repos the project's box may read (owner/repo, comma-separated, no spaces)
+myproject     18123   my-org/my-api,my-org/my-web
+other-thing   18124   my-user/other-thing
